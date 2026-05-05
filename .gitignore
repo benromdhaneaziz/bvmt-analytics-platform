@@ -1,0 +1,35 @@
+# Environment variables (contains secrets)
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Browser drivers (binaries)
+chromedriver.exe
+msedgedriver.exe
+scraping/msedgedriver.exe
+
+# Temporary / upload folders
+temp/
+uploaded_images/
+
+# FAISS vector store (large binary)
+vectorstore/
+
+# IDE
+.vscode/
+.idea/
